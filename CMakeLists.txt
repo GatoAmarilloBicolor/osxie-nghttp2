@@ -1,4 +1,4 @@
-project(darling-nghttp2 VERSION 1.41.90)
+project(osxie-nghttp2 VERSION 1.41.90)
 
 set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake" ${CMAKE_MODULE_PATH})
 include(Version)
@@ -16,7 +16,7 @@ create_symlink(
 set(DYLIB_INSTALL_NAME "/usr/lib/libapple_nghttp2.dylib")
 set(DYLIB_CURRENT_VERSION "${PROJECT_VERSION}")
 
-add_darling_library(nghttp2
+add_osxie_library(nghttp2
 	lib/nghttp2_buf.c
 	lib/nghttp2_callbacks.c
 	lib/nghttp2_debug.c
@@ -59,4 +59,4 @@ target_link_libraries(nghttp2 PRIVATE
 	system
 )
 
-install(TARGETS nghttp2 DESTINATION libexec/darling/usr/lib)
+install(TARGETS nghttp2 DESTINATION libexec/osxie/usr/lib)
